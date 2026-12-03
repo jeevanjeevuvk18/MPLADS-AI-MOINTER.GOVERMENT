@@ -1,0 +1,11 @@
+
+[     UTC     ] Logs for mplads-ai-mointer1-n7enthtkomcgltrdt5igtp.streamlit.app/
+────────────────────────────────────────────────────────────────────────────────────────
+[03:51:38] 🚀 Starting up repository: 'mplads-ai-mointer1', branch: 'main', main module: 'app (1).py'
+[03:51:38] 🐙 Cloning repository...
+[03:51:39] 🐙 Cloning into '/mount/src/mplads-ai-mointer1'...
+
+[03:51:39] 🐙 Cloned repository!
+[03:51:39] 🐙 Pulling code changes from Github...
+[03:51:40] ❗️ The main module file does not exist: /mount/src/mplads-ai-mointer1/app (1).py
+[03:51:40] ❗️ Error during processing dependencies! Please fix the error and push an update, or try restarting the app.
